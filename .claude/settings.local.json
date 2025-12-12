@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python test_integrity.py:*)",
+      "Bash(python chrome_profile_manager.py:*)",
+      "Bash(copy chrome_profile_manager.py chrome_profile_manager_backup.py)",
+      "Bash(python chrome_profile_manager_new.py:*)",
+      "Bash(cp:*)",
+      "Bash(del chrome_profile_manager_retro.html chrome_profile_manager_retro_backup.html retro_server.py retro_server_backup.py requirements_retro.txt README_RETRO.md)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

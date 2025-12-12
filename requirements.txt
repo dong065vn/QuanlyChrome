@@ -1,0 +1,15 @@
+# Chrome Profile Manager - Requirements
+# Python version: 3.7 trở lên
+
+# Thư viện bắt buộc (cài qua pip)
+psutil>=5.8.0
+
+# Các thư viện có sẵn trong Python (không cần cài):
+# - tkinter (GUI)
+# - shutil (copy files)
+# - os (file operations)
+# - json (metadata)
+# - pathlib (path handling)
+# - datetime (timestamp)
+# - zipfile (ZIP compression)
+# - hashlib (checksum)
