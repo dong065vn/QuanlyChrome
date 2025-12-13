@@ -1,15 +1,16 @@
-# Chrome Profile Manager - Requirements
-# Python version: 3.7 trở lên
+# Chrome Profile Manager v2.0 - Requirements
+# Python version: 3.8+
 
-# Thư viện bắt buộc (cài qua pip)
-psutil>=5.8.0
+# UI Framework (Modern)
+customtkinter>=5.2.0
+CTkMessagebox>=2.5
 
-# Các thư viện có sẵn trong Python (không cần cài):
-# - tkinter (GUI)
-# - shutil (copy files)
-# - os (file operations)
-# - json (metadata)
-# - pathlib (path handling)
-# - datetime (timestamp)
-# - zipfile (ZIP compression)
-# - hashlib (checksum)
+# Image support for CustomTkinter
+pillow>=9.0.0
+
+# Process management
+psutil>=5.9.0
+
+# Built-in modules (không cần cài):
+# - os, shutil, json, subprocess, zipfile
+# - time, threading, sqlite3, datetime, pathlib
